@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abdul Aahan — 3D Game Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Abdul Ahan</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#works">Works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2>3D Game Developer</h2>
+          <p class="lead">
+            Passionate 3D game developer who brings immersive worlds to life with strong modeling, efficient workflows, and cinematic polish. Focused on gameplay-ready assets, realtime optimisation, and striking visual storytelling.
+          </p>
+          <p class="meta"><strong>Skills:</strong> 3D modeling; Texturing; Unity/Unreal; Optimization; Shader basics</p>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-photo">
+            <img src="Jhon.jpg" alt="Profile photo of Abdul Aahan" />
+          </div>
+          <div class="profile-caption">
+            <strong>Abdul Ahan</strong>
+            <span>3D Game Developer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="works">
+      <div class="container">
+        <h3 class="section-title">Selected Works</h3>
+        <p class="section-sub">Scroll horizontally to explore four highlighted projects</p>
+
+        <div class="works-scroller" tabindex="0" aria-label="Projects scroller">
+          <article class="work-card">
+            <img src="Spider man.jpg" alt="Work 1 preview" />
+            <div class="work-info">
+              <h4>Spiderman Model</h4>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="Zua - Unreal Engine 5, Niels Timmerman.jpg" alt="Work 2 preview" />
+            <div class="work-info">
+              <h4>Zua 3D Model</h4>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="UE4_ Realtime fur test on RTX 3080, Jelena Jovanovic.jpg" alt="Work 3 preview" />
+            <div class="work-info">
+              <h4>Animal Model</h4>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="download.jpg" alt="Work 4 preview" />
+            <div class="work-info">
+              <h4>Realistic Environment model</h4>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h3 class="section-title">Contact</h3>
+        <p class="contact-line"><strong>Email:</strong> <a href="mailto:abdul.aahan@example.com">abdul.aahan@example.com</a></p>
+        <p class="contact-line"><strong>Location:</strong> Based in India</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Abdul Aahan — 3D Game Developer</small>
+    </div>
+  </footer>
+
+  <script>
+    // only a tiny helper to set year; still plain HTML/CSS site otherwise
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
